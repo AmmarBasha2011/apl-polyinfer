@@ -1,20 +1,20 @@
 {
-  "name": "polyinfer",
-  "package": "polyinfer",
-  "version": "1.0.0",
-  "title": "مكتبة polyinfer — مكتبة polyinfer للغة APL للغة APL",
-  "description": "مكتبة polyinfer للغة APL. كلمات عربية للغة APL تلف حزمة polyinfer.",
-  "entry": "polyinfer_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "polyinfer"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "polyinfer"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-polyinfer"
+ "name": "polyinfer",
+ "package": "polyinfer",
+ "version": "1.0.0",
+ "title": "مكتبة polyinfer للغة APL",
+ "description": "مكتبة polyinfer للغة APL. كلمات عربية للغة APL تلف حزمة polyinfer.",
+ "entry": "polyinfer_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "polyinfer"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "polyinfer"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-polyinfer"
 }
