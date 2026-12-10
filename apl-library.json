@@ -3,7 +3,7 @@
  "package": "polyinfer",
  "version": "1.0.0",
  "title": "مكتبة polyinfer للغة APL",
- "description": "مكتبة polyinfer للغة APL. كلمات عربية للغة APL تلف حزمة polyinfer.",
+ "description": "استدلال موحّد عبر محرّكات متعددة بأسماء عربية: ONNX Runtime وOpenVINO وTensorRT.",
  "entry": "polyinfer_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
